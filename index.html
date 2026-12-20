@@ -1,332 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
-<<<<<<< HEAD
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Atharv Chavan — DevOps Engineer</title>
-<meta name="description" content="Atharv Chavan, DevOps engineer. Linux, Docker, CI/CD pipelines, documented as a working set of engineering drawings.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atharv Chavan · DevOps Engineer Intern</title>
+<meta name="description" content="Portfolio of Atharv Chavan, DevOps engineer intern in Navi Mumbai. Linux, Docker, GitHub Actions and CI/CD.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<div class="regmark regmark--tl" aria-hidden="true"></div>
-<div class="regmark regmark--tr" aria-hidden="true"></div>
-<div class="regmark regmark--bl" aria-hidden="true"></div>
-<div class="regmark regmark--br" aria-hidden="true"></div>
-
-<header class="topbar">
-  <a class="topbar__mark" href="#top">A. CHAVAN</a>
-  <nav class="topbar__nav">
-    <a href="#pipeline">Pipeline</a>
-    <a href="#log">Log</a>
-    <a href="#parts">Parts</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
+<header class="top">
+  <a class="brand" href="#top">Atharv Chavan</a>
+  <nav>
+    <a href="#stack">Stack</a><a href="#internship">Internship</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
   </nav>
-  <button class="topbar__toggle" id="navToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open menu">
-    <span></span><span></span><span></span>
-  </button>
+  <div class="top-btns">
+    <a class="pill" href="https://github.com/atharvvchavan">GitHub</a>
+    <a class="pill solid" href="mailto:chavanatharvv@gmail.com">Hire me</a>
+  </div>
 </header>
-<nav class="mobilenav" id="mobileNav">
-  <a href="#pipeline">Pipeline</a>
-  <a href="#log">Log</a>
-  <a href="#parts">Parts</a>
-  <a href="#about">About</a>
-  <a href="#contact">Contact</a>
-</nav>
 
 <main id="top">
-
-  <!-- HERO -->
-  <section class="sheet sheet--dark hero">
-    <div class="hero__grid">
-      <div class="hero__title">
-        <p class="hero__kicker">Drawing title</p>
-        <h1>Atharv<br>Chavan</h1>
-        <p class="hero__role">DevOps Engineer — in training, in production</p>
-      </div>
-      <div class="hero__intro">
-        <p>I'm learning DevOps the way you learn to weld: by doing it, on real metal. Linux servers, Docker images, CI/CD pipelines — every one built, broken, fixed, and written up on GitHub, scripts and all.</p>
-        <div class="hero__actions">
-          <a class="btn" href="#pipeline">View the work</a>
-          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="shell">
+      <div class="hero-row">
+        <div>
+          <p class="hello">Hi, I'm</p>
+          <h1>Atharv Chavan.</h1>
+          <p class="tag">Commits in. Releases out.</p>
         </div>
+        <p class="side">DevOps engineer intern from Navi Mumbai and a third-year computer engineering student. I build small projects with Linux, Docker and GitHub Actions, <b>document them honestly on GitHub</b>, and I'm looking for a first DevOps role where I can keep learning from a team.</p>
       </div>
-    </div>
-
-    <div class="revtable">
-      <div class="revtable__head">
-        <span>Rev</span><span>Date</span><span>Description</span>
-      </div>
-      <div class="revtable__row">
-        <span>R3</span><span>2026</span><span>Added a 10% error-rate alert and a manual production approval gate</span>
-      </div>
-      <div class="revtable__row">
-        <span>R2</span><span>2026</span><span>Promoted one built image digest from staging to production, with rollback</span>
-      </div>
-      <div class="revtable__row">
-        <span>R1</span><span>2026</span><span>First CI pipeline: lint, tests on two Python versions, coverage gate, security scans</span>
-      </div>
-      <div class="revtable__row">
-        <span>R0</span><span>2024</span><span>Initial commit — Ubuntu server hardened, SSH keys only, first cron jobs</span>
-      </div>
-      <div class="revtable__row revtable__row--open">
-        <span>R4</span><span>Now</span><span>Open to DevOps internships and junior roles — status: pending review</span>
-      </div>
+      <ul class="rows" id="stack">
+        <li><span class="big">Linux</span><code>ssh-keygen · ufw enable</code></li>
+        <li><span class="big">Docker</span><code>docker compose up</code></li>
+        <li><span class="big">GitHub Actions</span><code>gh workflow run</code></li>
+        <li><span class="big">Observability</span><code>error_rate &gt; 10%</code></li>
+      </ul>
     </div>
   </section>
 
-  <!-- PIPELINE / PROJECTS -->
-  <section class="sheet sheet--paper" id="pipeline">
-    <h2 class="h2">Pipeline</h2>
-    <p class="lede">Four projects, run like stages in a build: each one has to pass before I call it done.</p>
-
-    <div class="flow" id="flow"></div>
-  </section>
-
-  <!-- EXPERIENCE / LOG -->
-  <section class="sheet sheet--dark" id="log">
-    <h2 class="h2 h2--light">Build log</h2>
-    <p class="lede lede--light">DevOps Engineer Intern, UpStartIntern — remote, Dec 2026. Four reviewed projects, all four approved.</p>
-
-    <div class="term">
-      <div class="term__bar"><span></span><span></span><span></span><p>intern-capstone — last run</p></div>
-      <pre class="term__body">[container]  build python:3.12-slim, non-root user, gunicorn ................ OK
-[lint]       ruff . .......................................................... PASS
-[test]       pytest on 3.11 + 3.12, coverage 92% ............................. PASS (gate 90%)
-[scan]       bandit + pip-audit .............................................. 1 FIXED (flask CVE)
-[build]      docker build, tag by commit digest ............................. OK
-[deploy]     main → staging → production, same digest, self-hosted runner .... OK
-[drill]      manual rollback workflow, one click .............................. OK
-[alert]      error-rate gate at 10%, deliberately broken release (40% fail) .. CAUGHT, PIPELINE FAILED</pre>
-    </div>
-  </section>
-
-  <!-- SKILLS / PARTS -->
-  <section class="sheet sheet--paper" id="parts">
-    <h2 class="h2">Parts list</h2>
-    <p class="lede">What the projects above are actually built from.</p>
-
-    <div class="bom">
-      <div class="bom__head"><span>Item</span><span>Category</span><span>Components</span></div>
-      <div class="bom__row"><span>01</span><span>OS &amp; scripting</span><span>Linux (Ubuntu Server), Bash, cron, SSH key auth, ufw firewall</span></div>
-      <div class="bom__row"><span>02</span><span>Containers</span><span>Docker, Docker Compose, Dockerfile hardening, Nginx, gunicorn, hadolint</span></div>
-      <div class="bom__row"><span>03</span><span>CI/CD</span><span>GitHub Actions, test matrices, security scans, staged deploys, manual approval, rollback</span></div>
-      <div class="bom__row"><span>04</span><span>Observability</span><span>Structured JSON logs, health checks, error-rate alerting, dashboards</span></div>
-      <div class="bom__row"><span>05</span><span>Version control</span><span>Git, GitHub, pull requests, required status checks</span></div>
-      <div class="bom__row"><span>06</span><span>Languages &amp; data</span><span>Python, Flask, pytest, ruff, mypy, HTML, CSS, JavaScript, PostgreSQL</span></div>
-      <div class="bom__row"><span>07</span><span>Cloud &amp; IaC</span><span>AWS EC2 &amp; S3, Terraform, Ansible, Checkov (exposure level)</span></div>
-    </div>
-  </section>
-
-  <!-- ABOUT / STAMP -->
-  <section class="sheet sheet--dark about" id="about">
-    <div class="about__text">
-      <h2 class="h2 h2--light">About</h2>
-      <p>I'm a beginner in DevOps, learning step by step on my own laptop and a Linux VM. I start small, break things on purpose, and write down what I learn — every repo has honest notes on what works and what's still rough.</p>
-      <p>So far: Linux and Bash, Docker and Compose, GitHub Actions. Looking for a first role where I keep learning from a team that will push back on my work.</p>
-    </div>
-    <div class="stamp" aria-hidden="true">
-      <div class="stamp__ring">
-        <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="92"/></svg>
-        <p class="stamp__text">Build it small — automate it — test it before anyone else has to</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT / TITLE BLOCK -->
-  <section class="sheet sheet--paper" id="contact">
-    <h2 class="h2">Contact</h2>
-
-    <div class="titleblock">
-      <div class="titleblock__meta">
-        <div><span>Name</span><strong>Atharv Chavan</strong></div>
-        <div><span>Role</span><strong>DevOps Engineer (intern-level)</strong></div>
-        <div><span>Status</span><strong>Open to internships &amp; junior roles</strong></div>
-        <div><span>Sheet</span><strong>1 of 1</strong></div>
-      </div>
-
-      <form class="titleblock__form" id="form" novalidate>
-        <div class="field"><label for="f-name">Name</label><input id="f-name" autocomplete="name"></div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email"></div>
-        <div class="choices" id="choices">
-          <button type="button" class="choice is-chosen" data-c="Job opportunity" aria-pressed="true"><span class="box"></span>Job opportunity</button>
-          <button type="button" class="choice" data-c="Collaboration" aria-pressed="false"><span class="box"></span>Collaboration</button>
+  <section class="shell block" id="internship">
+    <div class="duo">
+      <article class="panel">
+        <h2>UpStartIntern, December 2026</h2>
+        <p>Four reviewed projects, from a container to a monitored release. All four approved.</p>
+        <ol class="mini">
+          <li><b>Containerise</b><span>Flask app on a pinned python:3.12-slim image, non-root, gunicorn, hadolint.</span></li>
+          <li><b>CI pipeline</b><span>ruff, strict mypy, pytest with a 90% coverage gate, bandit and pip-audit. It caught a vulnerable Flask, which I upgraded.</span></li>
+          <li><b>Deploy and rollback</b><span>One image digest to staging and production, smoke tests, automatic and one-click rollback.</span></li>
+          <li><b>Capstone</b><span>dev to staging to production with health gates, manual approval and JSON logs.</span></li>
+        </ol>
+      </article>
+      <article class="panel">
+        <h2>What a health check missed</h2>
+        <p>A deliberately broken release with 40% failures still passed. So I added an alert.</p>
+        <div class="term small" id="miss" aria-label="Pipeline log">
+          <div class="l" data-t="$ deploy --env staging">$ deploy --env staging</div>
+          <div class="l ok" data-t="health check ........ pass">health check ........ pass</div>
+          <div class="l bad" data-t="error rate 40% ..... FAIL (limit 10%)">error rate 40% ..... FAIL (limit 10%)</div>
+          <div class="l" data-t="pipeline stopped. production untouched.">pipeline stopped. production untouched.</div>
         </div>
-        <div class="field field--full"><label for="f-msg">Message</label><textarea id="f-msg" rows="4"></textarea></div>
-        <button type="submit" class="btn btn--block">Send message</button>
-      </form>
+      </article>
     </div>
   </section>
 
+  <section class="shell block">
+    <h2 class="huge">One pipeline, every gate</h2>
+    <div class="window" id="win">
+      <div class="win-bar"><span>pipeline-capstone · main</span><span id="state">queued</span></div>
+      <div class="win-body" id="log"></div>
+    </div>
+    <div class="quad">
+      <div class="panel tiny"><b>Rollback drill</b><span>Documented, and practised.</span></div>
+      <div class="panel tiny"><b>Coverage gate</b><span>Builds fail under 90%.</span></div>
+      <div class="panel tiny"><b>Non-root images</b><span>Pinned bases, hadolint clean.</span></div>
+      <div class="panel tiny"><b>Approval step</b><span>A person signs off production.</span></div>
+    </div>
+  </section>
+
+  <section class="shell block" id="projects">
+    <h2 class="huge">Projects</h2>
+    <ul class="rows">
+      <li><span class="big sm">Unit Converter CI/CD</span><code>Python · Actions · Docker</code>
+        <p>Flask app with pytest. Pipeline runs flake8, tests on Python 3.11 and 3.12, a Docker build with smoke test and image publishing. Merged by pull request only when checks pass.</p></li>
+      <li><span class="big sm">Compose Notes App</span><code>Compose · Flask · PostgreSQL</code>
+        <p>Web app and database run together with a healthcheck and a named volume. Passwords stay in a .env file outside Git.</p></li>
+      <li><span class="big sm">Secure Linux Server</span><code>Ubuntu · Bash · cron</code>
+        <p>SSH key login, password login off, ufw firewall. Backup, cleanup and health-check scripts run on cron.</p></li>
+      <li><span class="big sm">Portfolio Website</span><code>Nginx · Docker · Actions</code>
+        <p>Served from an Nginx container and deployed by a workflow on a self-hosted runner. <a href="https://atharvchavanportfolio.netlify.app">atharvchavanportfolio.netlify.app</a></p></li>
+    </ul>
+  </section>
+
+  <section class="shell block contact" id="contact">
+    <div class="cta">
+      <h2 class="huge">Have a pipeline that needs a teammate?</h2>
+      <p class="muted">I'm open to DevOps internships and junior roles. Write to me, and I'll reply within a day or two.</p>
+      <div class="cta-btns">
+        <a class="pill solid big-btn" href="mailto:chavanatharvv@gmail.com?subject=Hello%20Atharv">Send an email</a>
+        <button class="pill big-btn" id="copy" type="button" data-email="chavanatharvv@gmail.com">Copy email address</button>
+        <a class="pill big-btn" href="https://github.com/atharvvchavan">View GitHub</a>
+        <a class="pill big-btn" href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">Connect on LinkedIn</a>
+      </div>
+      <p class="copied" id="copied" role="status"></p>
+    </div>
+    <ul class="rows contact-rows">
+      <li><span class="lab">Email</span><a href="mailto:chavanatharvv@gmail.com">chavanatharvv@gmail.com</a></li>
+      <li><span class="lab">Phone</span><a href="tel:+918928323714">+91 89283 23714</a></li>
+      <li><span class="lab">GitHub</span><a href="https://github.com/atharvvchavan">github.com/atharvvchavan</a></li>
+      <li><span class="lab">LinkedIn</span><a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">Atharv Chavan on LinkedIn</a></li>
+      <li><span class="lab">Portfolio</span><a href="https://atharvchavanportfolio.netlify.app">atharvchavanportfolio.netlify.app</a></li>
+      <li><span class="lab">Location</span><span>Navi Mumbai, India</span></li>
+    </ul>
+    <p class="closing">Build it. Ship it. Watch it. Fix it.</p>
+  </section>
 </main>
-
-<footer class="foot">
-  <p>chavanatharvv@gmail.com</p>
-  <p>
-    <a href="https://github.com/atharvvchavan" target="_blank" rel="noopener">GitHub</a>
-    <a href="https://www.linkedin.com/in/atharv-chavan-9441a2363" target="_blank" rel="noopener">LinkedIn</a>
-  </p>
-  <p class="foot__small">Learning in public. Drawn up <span id="year"></span>.</p>
-</footer>
-
+<footer class="shell foot"><span>© 2026 Atharv Naresh Chavan</span><span class="foot-links"><a href="https://github.com/atharvvchavan">GitHub</a><a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a><a href="#top">Back to top</a></span></footer>
 <script src="script.js"></script>
 </body>
-=======
-
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Atharv Chavan · DevOps Engineer Intern</title>
-  <meta name="description"
-    content="Portfolio of Atharv Chavan, DevOps engineer intern in Navi Mumbai. Linux, Docker, GitHub Actions and CI/CD.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap"
-    rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-
-<body>
-  <header class="top">
-    <a class="brand" href="#top">Atharv Chavan</a>
-    <nav>
-      <a href="#stack">Stack</a><a href="#internship">Internship</a><a href="#projects">Projects</a><a
-        href="#contact">Contact</a>
-    </nav>
-    <div class="top-btns">
-      <a class="pill" href="https://github.com/atharvvchavan">GitHub</a>
-      <a class="pill solid" href="mailto:chavanatharvv@gmail.com">Hire me</a>
-    </div>
-  </header>
-
-  <main id="top">
-    <section class="hero">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="shell">
-        <div class="hero-row">
-          <div>
-            <p class="hello">Hi, I'm</p>
-            <h1>Atharv Chavan.</h1>
-            <p class="tag">Commits in. Releases out.</p>
-          </div>
-          <p class="side">DevOps engineer intern from Navi Mumbai and a third-year computer engineering student. I build
-            small projects with Linux, Docker and GitHub Actions, <b>document them honestly on GitHub</b>, and I'm
-            looking for a first DevOps role where I can keep learning from a team.</p>
-        </div>
-        <ul class="rows" id="stack">
-          <li><span class="big">Linux</span><code>ssh-keygen · ufw enable</code></li>
-          <li><span class="big">Docker</span><code>docker compose up</code></li>
-          <li><span class="big">GitHub Actions</span><code>gh workflow run</code></li>
-          <li><span class="big">Observability</span><code>error_rate &gt; 10%</code></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="shell block" id="internship">
-      <div class="duo">
-        <article class="panel">
-          <h2>UpStartIntern, December 2026</h2>
-          <p>Four reviewed projects, from a container to a monitored release. All four approved.</p>
-          <ol class="mini">
-            <li><b>Containerise</b><span>Flask app on a pinned python:3.12-slim image, non-root, gunicorn,
-                hadolint.</span></li>
-            <li><b>CI pipeline</b><span>ruff, strict mypy, pytest with a 90% coverage gate, bandit and pip-audit. It
-                caught a vulnerable Flask, which I upgraded.</span></li>
-            <li><b>Deploy and rollback</b><span>One image digest to staging and production, smoke tests, automatic and
-                one-click rollback.</span></li>
-            <li><b>Capstone</b><span>dev to staging to production with health gates, manual approval and JSON
-                logs.</span></li>
-          </ol>
-        </article>
-        <article class="panel">
-          <h2>What a health check missed</h2>
-          <p>A deliberately broken release with 40% failures still passed. So I added an alert.</p>
-          <div class="term small" id="miss" aria-label="Pipeline log">
-            <div class="l" data-t="$ deploy --env staging">$ deploy --env staging</div>
-            <div class="l ok" data-t="health check ........ pass">health check ........ pass</div>
-            <div class="l bad" data-t="error rate 40% ..... FAIL (limit 10%)">error rate 40% ..... FAIL (limit 10%)
-            </div>
-            <div class="l" data-t="pipeline stopped. production untouched.">pipeline stopped. production untouched.
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="shell block">
-      <h2 class="huge">One pipeline, every gate</h2>
-      <div class="window" id="win">
-        <div class="win-bar"><span>pipeline-capstone · main</span><span id="state">queued</span></div>
-        <div class="win-body" id="log"></div>
-      </div>
-      <div class="quad">
-        <div class="panel tiny"><b>Rollback drill</b><span>Documented, and practised.</span></div>
-        <div class="panel tiny"><b>Coverage gate</b><span>Builds fail under 90%.</span></div>
-        <div class="panel tiny"><b>Non-root images</b><span>Pinned bases, hadolint clean.</span></div>
-        <div class="panel tiny"><b>Approval step</b><span>A person signs off production.</span></div>
-      </div>
-    </section>
-
-    <section class="shell block" id="projects">
-      <h2 class="huge">Projects</h2>
-      <ul class="rows">
-        <li><span class="big sm">Unit Converter CI/CD</span><code>Python · Actions · Docker</code>
-          <p>Flask app with pytest. Pipeline runs flake8, tests on Python 3.11 and 3.12, a Docker build with smoke test
-            and image publishing. Merged by pull request only when checks pass.</p>
-        </li>
-        <li><span class="big sm">Compose Notes App</span><code>Compose · Flask · PostgreSQL</code>
-          <p>Web app and database run together with a healthcheck and a named volume. Passwords stay in a .env file
-            outside Git.</p>
-        </li>
-        <li><span class="big sm">Secure Linux Server</span><code>Ubuntu · Bash · cron</code>
-          <p>SSH key login, password login off, ufw firewall. Backup, cleanup and health-check scripts run on cron.</p>
-        </li>
-        <li><span class="big sm">Portfolio Website</span><code>Nginx · Docker · Actions</code>
-          <p>Served from an Nginx container and deployed by a workflow on a self-hosted runner. <a
-              href="https://atharvchavanportfolio.netlify.app">atharvchavanportfolio.netlify.app</a></p>
-        </li>
-      </ul>
-    </section>
-
-    <section class="shell block contact" id="contact">
-      <div class="cta">
-        <h2 class="huge">Have a pipeline that needs a teammate?</h2>
-        <p class="muted">I'm open to DevOps internships and junior roles. Write to me, and I'll reply within a day or
-          two.</p>
-        <div class="cta-btns">
-          <a class="pill solid big-btn" href="mailto:chavanatharvv@gmail.com?subject=Hello%20Atharv">Send an email</a>
-          <button class="pill big-btn" id="copy" type="button" data-email="chavanatharvv@gmail.com">Copy email
-            address</button>
-          <a class="pill big-btn" href="https://github.com/atharvvchavan">View GitHub</a>
-          <a class="pill big-btn" href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank"
-            rel="noopener">Connect on LinkedIn</a>
-        </div>
-        <p class="copied" id="copied" role="status"></p>
-      </div>
-      <ul class="rows contact-rows">
-        <li><span class="lab">Email</span><a href="mailto:chavanatharvv@gmail.com">chavanatharvv@gmail.com</a></li>
-        <li><span class="lab">Phone</span><a href="tel:+918928323714">+91 89283 23714</a></li>
-        <li><span class="lab">GitHub</span><a href="https://github.com/atharvvchavan">github.com/atharvvchavan</a></li>
-        <li><span class="lab">LinkedIn</span><a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank"
-            rel="noopener">Atharv Chavan on LinkedIn</a></li>
-        <li><span class="lab">Portfolio</span><a
-            href="https://atharvchavanportfolio.netlify.app">atharvchavanportfolio.netlify.app</a></li>
-        <li><span class="lab">Location</span><span>Navi Mumbai, India</span></li>
-      </ul>
-      <p class="closing">Build it. Ship it. Watch it. Fix it.</p>
-    </section>
-  </main>
-  <footer class="shell foot"><span>© 2026 Atharv Naresh Chavan</span><span class="foot-links"><a
-        href="https://github.com/atharvvchavan">GitHub</a><a href="https://www.linkedin.com/in/YOUR-USERNAME"
-        target="_blank" rel="noopener">LinkedIn</a><a href="#top">Back to top</a></span></footer>
-  <script src="script.js"></script>
-</body>
-
->>>>>>> 09aede9 (changes to portfolio site)
 </html>
