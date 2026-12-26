@@ -77,4 +77,4 @@ and open http://localhost:8000.
 
 ---
 
-Built by Atharv Naresh Chavan, Navi Mumbai, India.
+Built by Atharv Naresh Chavan
